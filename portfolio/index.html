@@ -6,6 +6,36 @@
     <title>Yugeswaran D | UI/UX & Frontend</title>
     <meta name="description" content="Portfolio of a creative UI/UX Designer and Frontend Developer">
     
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Yugeswaran D",
+          "alternateName": "Yugesh",
+          "url": "https://yugesh-6010.vercel.app/",
+          "email": "mailto:yugeshdhanasekaran@gmail.com",
+          "jobTitle": "UI/UX Designer & Frontend Developer",
+          "sameAs": [
+            "https://github.com/BlackDevil6010",
+            "https://www.linkedin.com/in/yugeswaran-d-37a65b28b/"
+          ],
+          "knowsAbout": ["UI/UX Design", "Figma", "React", "Tailwind CSS", "JavaScript", "Python", "NLP", "Prompt Engineering"]
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "MY-LogiC",
+          "description": "Contract Clause Extraction and Risk Analysis System using Python, NLP, and PostgreSQL",
+          "url": "https://my-logic.vercel.app/",
+          "author": { "@type": "Person", "name": "Yugeswaran D" }
+        }
+      ]
+    }
+    </script>
+    <script src="./portfolio-data.js"></script>
+    <script src="./ai-features.js" defer></script>
+
     <script src="https://cdn.tailwindcss.com"></script>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -333,9 +363,9 @@
                 </div>
                 
                 <div class="mt-16 flex items-center gap-8 text-gray-400 reveal" style="transition-delay: 400ms;">
-                    <a href="https://github.com/BlackDevil6010" target="_blank" class="hover:text-white transition-colors hoverable"><i class="fa-brands fa-github text-4xl"></i></a>
-                    <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" class="hover:text-white transition-colors hoverable"><i class="fa-brands fa-linkedin text-4xl"></i></a>
-                    <a href="#" class="hover:text-white transition-colors hoverable"><i class="fa-brands fa-dribbble text-4xl"></i></a>
+                    <a href="https://github.com/BlackDevil6010" target="_blank" rel="noopener" class="hover:text-white transition-colors hoverable" aria-label="GitHub"><i class="fa-brands fa-github text-4xl"></i></a>
+                    <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" rel="noopener" class="hover:text-white transition-colors hoverable" aria-label="LinkedIn"><i class="fa-brands fa-linkedin text-4xl"></i></a>
+                    <a href="mailto:yugeshdhanasekaran@gmail.com" class="hover:text-white transition-colors hoverable" aria-label="Email"><i class="fa-regular fa-envelope text-4xl"></i></a>
                 </div>
             </div>
             
@@ -389,12 +419,12 @@
                     <h2 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6">Selected Projects</h2>
                     <p class="text-gray-400 text-xl">Projects that defined my career path.</p>
                 </div>
-                <a href="#" class="hidden md:block text-lg font-bold border-b border-white/30 pb-1 hover:border-white hover:text-white transition-all hoverable">View All Projects</a>
+                <a href="#projects" id="view-all-projects-btn" class="hidden md:block text-lg font-bold border-b border-white/30 pb-1 hover:border-white hover:text-white transition-all hoverable">View All Projects <span class="text-xs text-primary font-sans not-italic ml-1">(Ctrl+K)</span></a>
             </div>
 
             <div class="grid md:grid-cols-2 gap-12">
                 
-                <a href="https://astounding-chebakia-d411ee.netlify.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://astounding-chebakia-d411ee.netlify.app/" target="_blank" rel="noopener" data-roles="frontend uiux" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1576435728678-68d0fbf94e91?q=80&w=2000&auto=format&fit=crop" alt="Apex Bikes" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -408,7 +438,7 @@
                     </div>
                 </a>
 
-                <a href="https://weatherapp6010.netlify.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://weatherapp6010.netlify.app/" target="_blank" rel="noopener" data-roles="frontend ai" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden bg-gradient-to-tr from-blue-600 to-cyan-400 flex items-center justify-center">
                         <i class="project-icon fa-solid fa-cloud-sun text-9xl text-white drop-shadow-2xl transition-transform duration-700"></i>
                     </div>
@@ -423,7 +453,7 @@
                     </div>
                 </a>
 
-                <a href="https://www.figma.com/design/sCTjozkLYh2vhz22zooTAy/creed-care-redesign?node-id=0-1&t=KQ6jhGYOkIQ3dRXe-1" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://www.figma.com/design/sCTjozkLYh2vhz22zooTAy/creed-care-redesign?node-id=0-1&t=KQ6jhGYOkIQ3dRXe-1" target="_blank" rel="noopener" data-roles="uiux" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=2000&auto=format&fit=crop" alt="Social Media Kit" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -437,8 +467,7 @@
                     </div>
                 </a>
 
-                <!-- Fixed the nested anchor/div structure here and replaced the missing local screenshot with a nice placeholder -->
-                <a href="https://my-logic.vercel.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://my-logic.vercel.app/" target="_blank" rel="noopener" data-roles="ai frontend" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="Screenshot.png" alt="MY-LogiC Project" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -451,9 +480,14 @@
                             <span class="text-sm border border-white/20 px-4 py-1.5 rounded-full mb-2">NLP</span>
                             <span class="text-sm border border-white/20 px-4 py-1.5 rounded-full mb-2">Postgresql</span>
                         </div>
+                        <div class="mt-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-150">
+                            <button type="button" onclick="event.preventDefault(); event.stopPropagation(); window.openMyLogicDemo && window.openMyLogicDemo();" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-primary to-secondary text-white text-sm font-sans not-italic font-semibold shadow-lg hover:scale-105 transition-transform inline-flex items-center gap-2 hoverable">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Interactive AI Demo
+                            </button>
+                        </div>
                     </div>
                 </a>
-                <a href="https://global-retail.vercel.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://global-retail.vercel.app/" target="_blank" rel="noopener" data-roles="frontend uiux" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="ecommerce.png" alt="E-commerce Dashboard" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -467,7 +501,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="https://crave-bit.vercel.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://crave-bit.vercel.app/" target="_blank" rel="noopener" data-roles="frontend uiux" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="food ordering system.png" alt="E-commerce Dashboard" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -481,7 +515,7 @@
                         </div>
                     </div>
                 </a>
-                <a href="https://travel-wanderlust.infinityfreeapp.com/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
+                <a href="https://travel-wanderlust.infinityfreeapp.com/" target="_blank" rel="noopener" data-roles="frontend" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
                     <div class="aspect-[4/3] overflow-hidden">
                         <img src="travelapp.png" alt="E-commerce Dashboard" class="project-img w-full h-full object-cover transition-transform duration-700">
                     </div>
@@ -495,17 +529,76 @@
                         </div>
                     </div>
                 </a>
-                <a href="https://railxpress.vercel.app/" target="_blank" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block">
-                    <div class="aspect-[4/3] overflow-hidden">
-                        <img src="trainticket.png" alt="E-commerce Dashboard" class="project-img w-full h-full object-cover transition-transform duration-700">
+                <a href="https://neuro-analyzer.vercel.app" target="_blank" rel="noopener" data-roles="ai frontend" class="group project-card relative rounded-3xl overflow-hidden cursor-pointer hoverable reveal block bg-[#0d0d14] border border-white/10">
+                    <div class="aspect-[4/3] overflow-hidden relative bg-gradient-to-br from-[#0c0d16] via-[#131426] to-[#1a1025] p-6 flex flex-col justify-between">
+                        <!-- Subtle glow -->
+                        <div class="absolute -top-12 -right-12 w-44 h-44 bg-primary/25 rounded-full blur-3xl pointer-events-none"></div>
+                        <div class="absolute -bottom-12 -left-12 w-44 h-44 bg-secondary/20 rounded-full blur-3xl pointer-events-none"></div>
+
+                        <!-- Top mini-HUD -->
+                        <div class="relative z-10 flex items-center justify-between text-[11px] font-sans not-italic">
+                            <span class="px-2.5 py-1 rounded-full bg-primary/20 border border-primary/40 text-primary font-semibold flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                NCS &amp; EMG Clinical AI
+                            </span>
+                            <span class="px-2.5 py-1 rounded-full bg-white/5 border border-white/10 text-gray-300">OCR + PDF.js</span>
+                        </div>
+
+                        <!-- Center Waveform & Metrics Preview -->
+                        <div class="relative z-10 my-auto rounded-2xl bg-black/50 border border-white/10 p-4 backdrop-blur-md group-hover:scale-[1.02] transition-transform duration-500">
+                            <div class="flex items-center justify-between text-[11px] text-gray-400 font-sans not-italic mb-2">
+                                <span>Median Motor NCS • Waveforms</span>
+                                <span class="text-emerald-400 font-semibold">Normal Ref</span>
+                            </div>
+                            <svg viewBox="0 0 320 76" class="w-full h-16 overflow-visible" aria-hidden="true">
+                                <defs>
+                                    <linearGradient id="neuroWave" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#6366f1"/>
+                                        <stop offset="50%" stop-color="#a855f7"/>
+                                        <stop offset="100%" stop-color="#ec4899"/>
+                                    </linearGradient>
+                                </defs>
+                                <line x1="0" y1="38" x2="320" y2="38" stroke="rgba(255,255,255,0.08)" stroke-dasharray="4 4"/>
+                                <path d="M0,38 L38,38 L52,14 L64,62 L78,24 L92,44 L110,38 L160,38 L174,10 L186,66 L200,22 L216,42 L236,38 L320,38" fill="none" stroke="url(#neuroWave)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <div class="grid grid-cols-3 gap-2 mt-2 text-[10px] font-sans not-italic">
+                                <div class="rounded-lg bg-white/5 px-2.5 py-1.5 border border-white/5">
+                                    <div class="text-gray-400">Latency</div>
+                                    <div class="text-white font-bold">3.2 ms</div>
+                                </div>
+                                <div class="rounded-lg bg-white/5 px-2.5 py-1.5 border border-white/5">
+                                    <div class="text-gray-400">Amplitude</div>
+                                    <div class="text-white font-bold">9.4 mV</div>
+                                </div>
+                                <div class="rounded-lg bg-white/5 px-2.5 py-1.5 border border-white/5">
+                                    <div class="text-gray-400">Velocity</div>
+                                    <div class="text-primary font-bold">56.8 m/s</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom label -->
+                        <div class="relative z-10 flex items-center justify-between text-xs text-gray-300 font-sans not-italic">
+                            <span class="font-semibold text-white">Neuro-Analyzer</span>
+                            <span class="text-gray-400">KG Hospital Ref • pdf-lib</span>
+                        </div>
                     </div>
-                    <div class="project-overlay absolute inset-0 bg-black/80 opacity-0 transition-opacity duration-300 flex flex-col justify-end p-12">
-                        <h3 class="text-3xl font-bold mb-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">RailXpress</h3>
-                        <p class="text-gray-300 text-lg mb-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Train Ticket Booking System</p>
-                        <div class="flex flex-wrap gap-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100">
-                            <span class="text-sm border border-white/20 px-4 py-1.5 rounded-full mb-2">HTML CSS JS</span>
-                            <span class="text-sm border border-white/20 px-4 py-1.5 rounded-full mb-2">PHP</span>
-                            <span class="text-sm border border-white/20 px-4 py-1.5 rounded-full mb-2">MySQL</span>
+                    <div class="project-overlay absolute inset-0 bg-black/85 opacity-0 transition-opacity duration-300 flex flex-col justify-end p-10 md:p-12">
+                        <h3 class="text-3xl font-bold mb-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Neuro-Analyzer</h3>
+                        <p class="text-gray-300 text-base md:text-lg mb-5 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">NCS &amp; EMG Clinical Report Analyzer with OCR/PDF parsing &amp; aligned PDF report generation.</p>
+                        <div class="flex flex-wrap gap-2.5 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-100">
+                            <span class="text-xs border border-white/20 px-3.5 py-1 rounded-full">React / TypeScript</span>
+                            <span class="text-xs border border-white/20 px-3.5 py-1 rounded-full">Tesseract.js</span>
+                            <span class="text-xs border border-white/20 px-3.5 py-1 rounded-full">PDF.js &amp; pdf-lib</span>
+                            <span class="text-xs border border-white/20 px-3.5 py-1 rounded-full">Electron</span>
+                        </div>
+                        <div class="mt-4 flex flex-wrap gap-3 translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-150">
+                            <span class="px-4 py-2 rounded-full bg-gradient-to-r from-primary to-secondary text-white text-xs font-sans not-italic font-semibold inline-flex items-center gap-1.5">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live App
+                            </span>
+                            <button type="button" onclick="event.preventDefault(); event.stopPropagation(); window.open('https://github.com/BlackDevil6010/neuro-analyzer', '_blank', 'noopener');" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white text-xs font-sans not-italic font-semibold inline-flex items-center gap-1.5 transition-colors hoverable">
+                                <i class="fa-brands fa-github"></i> GitHub Repo
+                            </button>
                         </div>
                     </div>
                 </a>
@@ -756,20 +849,20 @@
                             </div>
                             <div>
                                 <p class="text-sm text-gray-400 mb-1">Chat on WhatsApp</p>
-                                <a href="#" class="text-2xl font-medium hover:text-secondary transition-colors hoverable">+91 8754251849</a>
+                                <a href="https://wa.me/918754251849" target="_blank" rel="noopener" class="text-2xl font-medium hover:text-secondary transition-colors hoverable">+91 8754251849</a>
                             </div>
                         </div>
                     </div>
 
                     <div class="flex gap-5">
-                        <a href="https://github.com/BlackDevil6010" target="_blank" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black transition-all duration-300 hoverable transform hover:-translate-y-1">
+                        <a href="https://github.com/BlackDevil6010" target="_blank" rel="noopener" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black transition-all duration-300 hoverable transform hover:-translate-y-1" aria-label="GitHub">
                             <i class="fa-brands fa-github text-2xl"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-[#0077b5] hover:text-white hover:border-[#0077b5] transition-all duration-300 hoverable transform hover:-translate-y-1">
+                        <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" rel="noopener" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-[#0077b5] hover:text-white hover:border-[#0077b5] transition-all duration-300 hoverable transform hover:-translate-y-1" aria-label="LinkedIn">
                             <i class="fa-brands fa-linkedin-in text-2xl"></i>
                         </a>
-                        <a href="#" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-[#ea4c89] hover:text-white hover:border-[#ea4c89] transition-all duration-300 hoverable transform hover:-translate-y-1">
-                            <i class="fa-brands fa-dribbble text-2xl"></i>
+                        <a href="mailto:yugeshdhanasekaran@gmail.com" class="w-14 h-14 rounded-full border border-white/10 flex items-center justify-center text-gray-400 hover:bg-primary hover:text-white hover:border-primary transition-all duration-300 hoverable transform hover:-translate-y-1" aria-label="Email">
+                            <i class="fa-regular fa-envelope text-2xl"></i>
                         </a>
                     </div>
                 </div>
@@ -805,9 +898,9 @@
                 <p class="text-gray-500 text-sm mt-2">&copy; 2025 Yugeswaran D. All rights reserved.</p>
             </div>
             <div class="flex gap-6">
-                <a href="#" class="text-gray-400 hover:text-white transition-colors hoverable">Instagram</a>
-                <a href="#" class="text-gray-400 hover:text-white transition-colors hoverable">Twitter</a>
-                <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" class="text-gray-400 hover:text-white transition-colors hoverable">LinkedIn</a>
+                <a href="https://github.com/BlackDevil6010" target="_blank" rel="noopener" class="text-gray-400 hover:text-white transition-colors hoverable">GitHub</a>
+                <a href="mailto:yugeshdhanasekaran@gmail.com" class="text-gray-400 hover:text-white transition-colors hoverable">Email</a>
+                <a href="https://www.linkedin.com/in/yugeswaran-d-37a65b28b/" target="_blank" rel="noopener" class="text-gray-400 hover:text-white transition-colors hoverable">LinkedIn</a>
             </div>
         </div>
     </footer>
@@ -818,7 +911,15 @@
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <div class="glass p-2 rounded-2xl border border-white/10 overflow-hidden">
-                <img id="cert-image" src="" alt="Certificate" class="w-full h-auto rounded-xl">
+                <img id="cert-image" src="" alt="Certificate" class="w-full h-auto rounded-xl hidden">
+                <div id="cert-preview-card" class="hidden p-10 md:p-14 rounded-xl bg-gradient-to-br from-[#12121a] via-[#171724] to-[#0f0f14] border border-white/10 text-center space-y-5 font-sans" style="font-style: normal;">
+                    <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-tr from-primary to-secondary flex items-center justify-center text-white text-2xl shadow-lg shadow-primary/30">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                    <div class="text-xs uppercase tracking-[0.25em] text-primary font-bold">Verified Credential</div>
+                    <h4 id="cert-preview-title" class="text-3xl font-bold text-white"></h4>
+                    <p class="text-gray-400 text-sm max-w-md mx-auto">Issued to <span class="text-white font-semibold">Yugeswaran D</span> — Verified in portfolio credentials.</p>
+                </div>
             </div>
             <h3 id="cert-title" class="text-2xl font-bold text-center mt-6 text-white"></h3>
         </div>
@@ -829,11 +930,24 @@
         function openCertModal(title, imageSrc) {
             const modal = document.getElementById('cert-modal');
             const img = document.getElementById('cert-image');
+            const previewCard = document.getElementById('cert-preview-card');
+            const previewTitle = document.getElementById('cert-preview-title');
             const titleEl = document.getElementById('cert-title');
             
             // Set content
-            img.src = imageSrc;
             titleEl.textContent = title;
+            if (imageSrc && imageSrc.trim() !== '') {
+                img.src = imageSrc;
+                img.classList.remove('hidden');
+                if (previewCard) previewCard.classList.add('hidden');
+            } else {
+                img.removeAttribute('src');
+                img.classList.add('hidden');
+                if (previewCard) {
+                    previewCard.classList.remove('hidden');
+                    if (previewTitle) previewTitle.textContent = title;
+                }
+            }
             
             // Show modal
             modal.classList.remove('hidden');

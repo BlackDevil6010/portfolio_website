@@ -1,0 +1,83 @@
+# Yugeswaran D (Yugesh)
+
+> UI/UX Designer, Frontend Developer, and AI Product Builder based in Coimbatore, India. Final-year B.Tech IT student at Sri Ramakrishna Institute of Technology (May 2027) building web applications with React, Tailwind CSS, Node.js, Python Flask, and Generative AI / LegalBERT.
+
+## Contact & Links
+- Portfolio: https://yugesh-6010.vercel.app/
+- Resume (PDF): https://yugesh-6010.vercel.app/Yugeswaran_Resume.pdf
+- Email: yugeshdhanasekaran@gmail.com
+- Phone / WhatsApp: +91 8754251849
+- GitHub: https://github.com/BlackDevil6010
+- LinkedIn: https://www.linkedin.com/in/yugeswaran-d-37a65b28b/
+- Availability: Available for freelance projects and entry-level SWE / Frontend / UI-UX roles.
+
+## Technical Skills
+- **UI/UX Design:** User Research & Personas, Wireframing & Prototyping, Design Systems (Figma), Interaction Design
+- **Frontend Dev:** HTML5, CSS3, JavaScript (ES6+), ReactJS, Vue, AngularJS, Tailwind CSS, SASS, Bootstrap, GSAP & Three.js Animations, Responsive & Accessible UI
+- **Backend & Databases:** Node.js, Express, Python Flask, PHP, MySQL, Firebase, Supabase, CMS Integration
+- **AI / ML:** Generative AI, LegalBERT, NLP, Prompt Engineering
+- **Tools & Cloud:** Git, GitHub, CI/CD Pipelines, Vercel, AWS (Basic)
+
+## Selected Projects
+1. **MY-LogiC — Contract Clause Extraction & Risk Analysis System**
+   - URL: https://my-logic.vercel.app/
+   - Summary: Web app extracting legal contract clauses and flagging risk areas using GenAI and LegalBERT NLP models across 10+ risk categories with automated scoring. Interactive frontend for document upload, risk visualization, and clause drill-down; reduced manual contract review time by ~70% in demo evaluations.
+   - Stack: HTML, CSS, JavaScript, Python Flask, GenAI, LegalBERT, NLP
+
+2. **Global Retail — E-Commerce Dashboard**
+   - URL: https://global-retail.vercel.app/
+   - Summary: Responsive e-commerce admin dashboard with sales analytics, order management, product listings, and customer insights.
+   - Stack: ReactJS, CSS3, Figma, Bootstrap
+
+3. **Apex Bikes**
+   - URL: https://astounding-chebakia-d411ee.netlify.app/
+   - Summary: High-performance landing page for premium cycles.
+   - Stack: HTML, CSS, JavaScript, UI/UX
+
+4. **Weather App**
+   - URL: https://weatherapp6010.netlify.app/
+   - Summary: Real-time weather tracking with geolocation support.
+   - Stack: JavaScript, Weather API, Responsive UI
+
+5. **Social Media Kit**
+   - URL: https://www.figma.com/design/sCTjozkLYh2vhz22zooTAy/creed-care-redesign?node-id=0-1&t=KQ6jhGYOkIQ3dRXe-1
+   - Summary: Dark mode interface design system created in Figma.
+   - Stack: Figma, Design Systems, UI/UX
+
+6. **Crave Bit**
+   - URL: https://crave-bit.vercel.app/
+   - Summary: Food ordering system web application.
+   - Stack: Frontend Web, UI/UX
+
+7. **WanderLust**
+   - URL: https://travel-wanderlust.infinityfreeapp.com/
+   - Summary: Travel-guide web application.
+   - Stack: Web, UI/UX
+
+8. **Neuro-Analyzer — NCS & EMG Clinical Report Analyzer**
+   - URL: https://neuro-analyzer.vercel.app
+   - Repo: https://github.com/BlackDevil6010/neuro-analyzer
+   - Summary: NCS & EMG clinical report analyzer with KG Hospital reference values, OCR/PDF parsing, and aligned PDF generation.
+   - Stack: React, TypeScript, Tailwind CSS, Vite, Electron, Tesseract.js, PDF.js, pdf-lib
+
+## Experience & Internships
+- **Frontend Developer Intern — TechSolutions Inc.** (Jan 2024 – Present): Developing responsive web interfaces using React.js and Tailwind CSS; collaborating with UX designers for pixel-perfect implementation.
+- **Software Engineer Intern — JP Morgan / JPMorgan Chase & Co.** (Nov 2024 – Dec 2024 / Oct – Dec 2025 virtual experience): Software development lifecycles, financial data systems, backend optimization, and data visualization tools.
+- **UI/UX Design Intern — Creative Studio** (Jun 2024 – Nov 2024): User flows, wireframes for mobile applications, user research, and usability testing.
+- **Data Analyst Virtual Intern — Deloitte** (Jun – Dec 2024): Data analytics, business intelligence, visualization tools, and actionable insights from complex datasets.
+
+## Education
+- **B.Tech – Information Technology**, Sri Ramakrishna Institute of Technology, Coimbatore (Expected May 2027, CGPA: 7.12)
+- **Class XII**, Vidya Vikashini Matric Hr Sec School, Coimbatore (May 2023, 75.6%)
+
+## Certifications
+- Meta Frontend Developer (Coursera, 2024)
+- Google UX Design (Google Career Certificates, 2024)
+- AWS Cloud Practitioner (Amazon Web Services, 2024)
+- Prompt Engineering (Amazon Web Services, 2024 / 2025)
+- Google Data Analytics (Google, 2025)
+- Front-End Developer (Udemy, 2025) & UI/UX Designer (Great Learning, 2025)
+
+## Interactive Endpoints
+- `POST /api/chat` — Portfolio & Resume Q&A assistant endpoint (`{ message, history }`)
+- `POST /api/contact` — Contact & project brief submission endpoint (`{ name, email, message }`)

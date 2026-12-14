@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yugesh-6010.vercel.app/sitemap.xml
+# AI Agent Profile: https://yugesh-6010.vercel.app/llms.txt
